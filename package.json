@@ -1,0 +1,14 @@
+{
+    "name": "bot-whatsapp-gks",
+    "version": "1.0.0",
+    "description": "Bot de WhatsApp espiao para monitorar mensagens e atividades suspeitas em node.js sem uso de baileys",
+    "main": "index.js",
+    "scripts": {
+        "start": "node src/index.js"
+    },
+    "author": "GhosKernelSec",
+    "license": "MIT",
+    "dependencies": {
+        "@whiskeysockets/baileys": "^7.0.0-rc.9"
+    }
+}
